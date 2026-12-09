@@ -109,11 +109,7 @@ const legal = (file) => md(fs.readFileSync(path.join(root, 'src', file), 'utf8')
 
 write('privacy/index.html', page('Privacy Policy · HopAround', 'How the HopAround app handles your information.', legal('privacy.md')));
 write('terms/index.html', page('Terms of Use · HopAround', 'The terms for using the HopAround app.', legal('terms.md')));
-write('index.html', page('HopAround', 'Kids’ activities around your neighbourhood, in one place.', `
-<div class="hero">
-${LOGO}
-<div class="name">HopAround</div>
-<p>HopAround brings kids’ activities around your neighbourhood into one place, so you can see what’s on this week without hunting through a dozen websites.</p>
-<span class="pill">Coming soon to the App Store</span>
-</div>`, true));
+// Home page: src/home.js (from the approved board, drafts/home-hero).
+const BUNNY_INNER = BUNNY('#6E3E78', '#F2E3F2', '#FFFFFF', '#6E3E78').replace(/^<svg[^>]*>/, '').replace('</svg>', '');
+write('index.html', require('./src/home.js')({ LOGO, BUNNY_INNER }));
 console.log('built');
