@@ -356,7 +356,9 @@ module.exports = function home({ LOGO, BUNNY_INNER }) {
 <meta property="og:url" content="https://hoparoundkids.com/">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#FFFFFF">
-<link rel="icon" href="/favicon.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style>${CSS}</style>
 </head>
 <body>
