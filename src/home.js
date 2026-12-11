@@ -351,7 +351,7 @@ module.exports = function home({ LOGO, BUNNY_INNER }) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>HopAround: kids’ activities near you, all in one app</title>
-<meta name="description" content="No more checking 10+ websites to plan the week. Find all kids’ activities near you in one app. Free on iPhone in Canada, for kids 0 to 12 around Metro Vancouver.">
+<meta name="description" content="Tired of checking 10+ websites to plan the week? Find all kids’ activities near you in one app. Free on iPhone in Canada, for kids 0 to 12 around Metro Vancouver.">
 <meta property="og:title" content="HopAround: plan the fun, skip the hunt">
 <meta property="og:description" content="Find all kids’ activities near you in one app. Free on iPhone in Canada.">
 <meta property="og:url" content="https://hoparoundkids.com/">
@@ -369,7 +369,7 @@ module.exports = function home({ LOGO, BUNNY_INNER }) {
   <div class="in">
     <div class="copy">
       <h1>Plan the fun, <span class="l2"><span class="hl">skip the hunt.</span></span></h1>
-      <p class="tg"><span class="t1">No more checking 10+ websites to plan the week.</span> Find all kids’ activities near you in one app.</p>
+      <p class="tg"><span class="t1">Tired of checking 10+ websites to plan the week?</span> Find all kids’ activities near you in one app.</p>
       <ul class="stats" aria-label="HopAround in numbers">
         <li><b>800+</b><span>activities</span></li>
         <li><b>16</b><span>cities</span></li>
