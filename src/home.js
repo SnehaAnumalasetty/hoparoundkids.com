@@ -1,7 +1,7 @@
 // The hoparoundkids.com home page, built from the approved board (drafts/home-hero, 9 Dec 2026).
 // build.js calls this and writes index.html. Words, colours and icons come from the app.
 // Seasonal: the holiday chip and the three holiday pins (hol: 1) come off after the holidays.
-// Before launch: refresh the 800+ / 16 counts and the city list from the app's data.
+// Before launch: refresh the 900+ / 16 counts and the city list from the app's data.
 
 const ICON = {
   pin: '<path d="M12 21.5s7.5-6.6 7.5-11.8a7.5 7.5 0 1 0-15 0c0 5.2 7.5 11.8 7.5 11.8z"/><circle cx="12" cy="9.7" r="2.6"/>',
@@ -371,7 +371,7 @@ module.exports = function home({ LOGO, BUNNY_INNER }) {
       <h1>Plan the fun, <span class="l2"><span class="hl">skip the hunt.</span></span></h1>
       <p class="tg"><span class="t1">Tired of checking 10+ websites to plan the week?</span> Find all kids’ activities near you in one app.</p>
       <ul class="stats" aria-label="HopAround in numbers">
-        <li><b>800+</b><span>activities</span></li>
+        <li><b>900+</b><span>activities</span></li>
         <li><b>16</b><span>cities</span></li>
         <li><b>Free</b><span>to use</span></li>
       </ul>
