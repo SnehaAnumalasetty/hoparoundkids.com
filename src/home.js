@@ -417,7 +417,7 @@ module.exports = function home({ LOGO, BUNNY_INNER }) {
 </main>
 
 <footer class="foot">
-  <nav><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Use</a><a href="mailto:${EMAIL}">Contact</a></nav>
+  <nav><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Use</a><a href="mailto:${EMAIL}">Contact</a><a href="https://www.instagram.com/hoparound.kids/">Instagram</a></nav>
   <p>© 2026 HopAround · British Columbia, Canada</p>
   <p class="legal">Apple and the Apple logo are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</p>
 </footer>

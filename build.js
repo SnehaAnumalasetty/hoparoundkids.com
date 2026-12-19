@@ -94,7 +94,7 @@ const page = (title, description, body, home = false) => `<!doctype html>
 <div class="wrap">
 ${home ? '' : `<a class="brand" href="/">${LOGO}<span>HopAround</span></a>`}
 ${body}
-<footer><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Use</a><a href="mailto:hoparound4kids@gmail.com">hoparound4kids@gmail.com</a><span>British Columbia, Canada</span></footer>
+<footer><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Use</a><a href="mailto:hoparound4kids@gmail.com">hoparound4kids@gmail.com</a><a href="https://www.instagram.com/hoparound.kids/">Instagram</a><span>British Columbia, Canada</span></footer>
 </div>
 </body>
 </html>
