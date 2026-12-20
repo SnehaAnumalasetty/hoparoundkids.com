@@ -407,7 +407,7 @@ module.exports = function home({ LOGO, BUNNY_INNER }) {
   <section class="sec mom">
     <h2>Made by a toddler mom</h2>
     <p class="sub">I built HopAround to spend less time searching and more time out with my little one. I hope it does the same for your family.</p>
-    <p class="sign">— Sneha, maker of HopAround</p>
+    <p class="sign">— Sneha Anumalasetty, maker of HopAround</p>
     <a class="badge mb" href="${STORE}"><img src="/img/app-store-badge.svg" alt="Download on the App Store" width="144" height="48"></a>
   </section>
 
